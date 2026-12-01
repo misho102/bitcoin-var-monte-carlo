@@ -36,7 +36,7 @@ This project estimates 1-day Value at Risk (VaR) and Expected Shortfall (ES) for
 - No GARCH model
 
 ## How to run
-pip install numpy pandas matplotlib scipy yfinance openpyxl
+`pip install numpy pandas matplotlib scipy yfinance openpyxl`
 
 Open `CaBkursova.ipynb` and run all cells. The Monte Carlo backtest takes about 4 minutes. The random seed is fixed (42), so results are reproducible.
 
